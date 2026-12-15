@@ -1,478 +1,468 @@
 {
- "timestamp": "2026-12-15 09:01:54",
- "last_updated": "2026-12-15 09:01:54",
+ "timestamp": "2026-12-15 09:17:15",
+ "last_updated": "2026-12-15 09:17:15",
  "all_signals": [
   {
    "stock_name": "삼성전자",
-   "sz_value": -1.96,
+   "sz_value": -1.89,
    "signal": "OUT",
-   "price_a": 174700.0,
-   "price_b": 149200.0,
+   "price_a": 174100.0,
+   "price_b": 148000.0,
    "skew_long": 0.01,
    "skew_short": 0.04,
-   "timestamp": "2026-12-15 09:01:54"
+   "timestamp": "2026-12-15 09:17:15"
   },
   {
    "stock_name": "태양금속",
-   "sz_value": 1.07,
+   "sz_value": 1.14,
    "signal": "CHK",
-   "price_a": 4165.0,
-   "price_b": 4970.0,
+   "price_a": 4130.0,
+   "price_b": 4900.0,
    "skew_long": -0.13,
    "skew_short": 1.22,
-   "timestamp": "2026-12-15 09:01:54"
+   "timestamp": "2026-12-15 09:17:15"
   },
   {
    "stock_name": "대한제당",
-   "sz_value": 0.75,
+   "sz_value": 0.5,
    "signal": "CHK",
-   "price_a": 2890.0,
-   "price_b": 2150.0,
+   "price_a": 2865.0,
+   "price_b": 2160.0,
    "skew_long": -0.1,
    "skew_short": -1.2,
-   "timestamp": "2026-12-15 09:01:54"
+   "timestamp": "2026-12-15 09:17:15"
   },
   {
    "stock_name": "코오롱",
-   "sz_value": -0.47,
+   "sz_value": -0.52,
    "signal": "OUT",
-   "price_a": 20450.0,
-   "price_b": 11270.0,
+   "price_a": 20350.0,
+   "price_b": 11250.0,
    "skew_long": 0.06,
    "skew_short": -0.27,
-   "timestamp": "2026-12-15 09:01:54"
+   "timestamp": "2026-12-15 09:17:15"
   },
   {
    "stock_name": "현대차",
-   "sz_value": -0.95,
+   "sz_value": -0.84,
    "signal": "OUT",
-   "price_a": 268000.0,
-   "price_b": 141500.0,
+   "price_a": 269500.0,
+   "price_b": 141300.0,
    "skew_long": -0.48,
    "skew_short": 1.53,
-   "timestamp": "2026-12-15 09:01:54"
+   "timestamp": "2026-12-15 09:17:15"
   },
   {
    "stock_name": "대신증권",
-   "sz_value": -1.53,
+   "sz_value": -1.52,
    "signal": "OUT",
-   "price_a": 22400.0,
-   "price_b": 19520.0,
+   "price_a": 22350.0,
+   "price_b": 19460.0,
    "skew_long": 0.23,
    "skew_short": 0.25,
-   "timestamp": "2026-12-15 09:01:54"
+   "timestamp": "2026-12-15 09:17:15"
   },
   {
    "stock_name": "NH투자증권",
-   "sz_value": 0.34,
+   "sz_value": 0.18,
    "signal": "OUT",
-   "price_a": 24600.0,
+   "price_a": 24450.0,
    "price_b": 20900.0,
    "skew_long": 0.31,
    "skew_short": 0.11,
-   "timestamp": "2026-12-15 09:01:54"
+   "timestamp": "2026-12-15 09:17:15"
   },
   {
    "stock_name": "LG전자",
-   "sz_value": 0.03,
+   "sz_value": -0.07,
    "signal": "OUT",
-   "price_a": 150800.0,
-   "price_b": 54600.0,
+   "price_a": 148900.0,
+   "price_b": 54100.0,
    "skew_long": -0.51,
    "skew_short": 0.34,
-   "timestamp": "2026-12-15 09:01:54"
+   "timestamp": "2026-12-15 09:17:15"
   },
   {
    "stock_name": "한화솔루션",
-   "sz_value": -0.87,
+   "sz_value": -0.89,
    "signal": "OUT",
-   "price_a": 22650.0,
-   "price_b": 13980.0,
+   "price_a": 22500.0,
+   "price_b": 13910.0,
    "skew_long": -0.89,
    "skew_short": -0.05,
-   "timestamp": "2026-12-15 09:01:54"
+   "timestamp": "2026-12-15 09:17:15"
   },
   {
    "stock_name": "세방",
-   "sz_value": 1.19,
+   "sz_value": 1.18,
    "signal": "CHK",
-   "price_a": 12550.0,
-   "price_b": 8280.0,
+   "price_a": 12500.0,
+   "price_b": 8250.0,
    "skew_long": -0.27,
    "skew_short": 0.13,
-   "timestamp": "2026-12-15 09:01:54"
+   "timestamp": "2026-12-15 09:17:15"
   },
   {
    "stock_name": "LG생활건강",
-   "sz_value": -0.42,
+   "sz_value": -0.48,
    "signal": "OUT",
    "price_a": 256500.0,
-   "price_b": 96900.0,
+   "price_b": 97200.0,
    "skew_long": 0.39,
    "skew_short": -0.07,
-   "timestamp": "2026-12-15 09:01:54"
+   "timestamp": "2026-12-15 09:17:15"
   },
   {
    "stock_name": "아모레퍼시픽",
-   "sz_value": 1.28,
+   "sz_value": 1.4,
    "signal": "CHK",
-   "price_a": 144300.0,
+   "price_a": 145600.0,
    "price_b": 40500.0,
    "skew_long": 0.51,
    "skew_short": -0.51,
-   "timestamp": "2026-12-15 09:01:54"
+   "timestamp": "2026-12-15 09:17:15"
   },
   {
    "stock_name": "LG화학",
-   "sz_value": 0.99,
+   "sz_value": 1.68,
    "signal": "CHK",
-   "price_a": 258500.0,
-   "price_b": 115000.0,
+   "price_a": 260500.0,
+   "price_b": 113500.0,
    "skew_long": -0.21,
    "skew_short": -0.67,
-   "timestamp": "2026-12-15 09:01:54"
+   "timestamp": "2026-12-15 09:17:15"
   },
   {
    "stock_name": "아모레퍼시픽홀딩스",
-   "sz_value": 1.49,
+   "sz_value": 1.53,
    "signal": "CHK",
-   "price_a": 29600.0,
-   "price_b": 11500.0,
+   "price_a": 29625.0,
+   "price_b": 11490.0,
    "skew_long": 0.5,
    "skew_short": -0.06,
-   "timestamp": "2026-12-15 09:01:54"
+   "timestamp": "2026-12-15 09:17:15"
   },
   {
    "stock_name": "대한항공",
-   "sz_value": -0.07,
+   "sz_value": -0.05,
    "signal": "OUT",
-   "price_a": 32300.0,
-   "price_b": 25700.0,
+   "price_a": 32100.0,
+   "price_b": 25500.0,
    "skew_long": -0.1,
    "skew_short": -1.89,
-   "timestamp": "2026-12-15 09:01:54"
+   "timestamp": "2026-12-15 09:17:15"
   },
   {
    "stock_name": "S-Oil",
-   "sz_value": -1.79,
+   "sz_value": -1.52,
    "signal": "OUT",
-   "price_a": 94300.0,
-   "price_b": 61200.0,
+   "price_a": 96900.0,
+   "price_b": 61000.0,
    "skew_long": -0.65,
    "skew_short": 0.11,
-   "timestamp": "2026-12-15 09:01:54"
+   "timestamp": "2026-12-15 09:17:15"
   },
   {
    "stock_name": "한진칼",
-   "sz_value": -1.61,
+   "sz_value": -1.62,
    "signal": "OUT",
-   "price_a": 174300.0,
-   "price_b": 70900.0,
+   "price_a": 176100.0,
+   "price_b": 71900.0,
    "skew_long": -0.88,
    "skew_short": -0.41,
-   "timestamp": "2026-12-15 09:01:54"
+   "timestamp": "2026-12-15 09:17:15"
   },
   {
    "stock_name": "한국금융지주",
-   "sz_value": -0.22,
+   "sz_value": -0.0,
    "signal": "OUT",
-   "price_a": 142900.0,
-   "price_b": 111900.0,
+   "price_a": 143400.0,
+   "price_b": 110400.0,
    "skew_long": -0.18,
    "skew_short": 0.8,
-   "timestamp": "2026-12-15 09:01:54"
+   "timestamp": "2026-12-15 09:17:15"
   },
   {
    "stock_name": "미래에셋증권",
-   "sz_value": -0.8,
+   "sz_value": -0.54,
    "signal": "OUT",
-   "price_a": 24200.0,
-   "price_b": 9170.0,
+   "price_a": 24400.0,
+   "price_b": 9140.0,
    "skew_long": -1.17,
    "skew_short": -0.13,
-   "timestamp": "2026-12-15 09:01:54"
+   "timestamp": "2026-12-15 09:17:15"
   },
   {
    "stock_name": "두산",
-   "sz_value": -1.01,
+   "sz_value": -0.58,
    "signal": "OUT",
-   "price_a": 593000.0,
-   "price_b": 222000.0,
+   "price_a": 585000.0,
+   "price_b": 213500.0,
    "skew_long": -0.89,
    "skew_short": -0.33,
-   "timestamp": "2026-12-15 09:01:54"
+   "timestamp": "2026-12-15 09:17:15"
   },
   {
    "stock_name": "금호석유화학",
-   "sz_value": 1.37,
+   "sz_value": 1.73,
    "signal": "CHK",
-   "price_a": 102400.0,
-   "price_b": 40800.0,
+   "price_a": 101900.0,
+   "price_b": 40150.0,
    "skew_long": -0.67,
    "skew_short": -0.29,
-   "timestamp": "2026-12-15 09:01:54"
+   "timestamp": "2026-12-15 09:17:15"
   },
   {
    "stock_name": "LX하우시스",
-   "sz_value": -1.5,
+   "sz_value": -1.47,
    "signal": "OUT",
    "price_a": 23750.0,
-   "price_b": 15410.0,
+   "price_b": 15360.0,
    "skew_long": -0.44,
    "skew_short": -0.2,
-   "timestamp": "2026-12-15 09:01:54"
+   "timestamp": "2026-12-15 09:17:15"
   },
   {
    "stock_name": "삼성화재",
-   "sz_value": -2.56,
+   "sz_value": -1.98,
    "signal": "OUT",
-   "price_a": 525000.0,
-   "price_b": 371000.0,
+   "price_a": 535000.0,
+   "price_b": 369500.0,
    "skew_long": -0.21,
    "skew_short": -0.25,
-   "timestamp": "2026-12-15 09:01:54"
+   "timestamp": "2026-12-15 09:17:15"
   },
   {
    "stock_name": "SK케미칼",
-   "sz_value": -0.75,
+   "sz_value": -0.65,
    "signal": "OUT",
-   "price_a": 45450.0,
-   "price_b": 25000.0,
+   "price_a": 45700.0,
+   "price_b": 24950.0,
    "skew_long": 0.03,
    "skew_short": 0.24,
-   "timestamp": "2026-12-15 09:01:54"
+   "timestamp": "2026-12-15 09:17:15"
   },
   {
    "stock_name": "삼성전기",
-   "sz_value": -0.18,
+   "sz_value": -0.36,
    "signal": "OUT",
-   "price_a": 905000.0,
-   "price_b": 324000.0,
+   "price_a": 897000.0,
+   "price_b": 323500.0,
    "skew_long": -0.49,
    "skew_short": 0.51,
-   "timestamp": "2026-12-15 09:01:54"
+   "timestamp": "2026-12-15 09:17:15"
   },
   {
    "stock_name": "LG",
-   "sz_value": 1.16,
+   "sz_value": 1.12,
    "signal": "CHK",
-   "price_a": 103700.0,
-   "price_b": 62100.0,
+   "price_a": 103000.0,
+   "price_b": 61800.0,
    "skew_long": -0.25,
    "skew_short": -0.39,
-   "timestamp": "2026-12-15 09:01:54"
+   "timestamp": "2026-12-15 09:17:15"
   },
   {
    "stock_name": "삼성SDI",
-   "sz_value": -0.21,
+   "sz_value": -0.31,
    "signal": "OUT",
-   "price_a": 475000.0,
-   "price_b": 199700.0,
+   "price_a": 468500.0,
+   "price_b": 197900.0,
    "skew_long": -0.37,
    "skew_short": -0.03,
-   "timestamp": "2026-12-15 09:01:54"
+   "timestamp": "2026-12-15 09:17:15"
   },
   {
    "stock_name": "코오롱인더",
-   "sz_value": -1.52,
+   "sz_value": -1.61,
    "signal": "OUT",
-   "price_a": 37200.0,
-   "price_b": 22350.0,
+   "price_a": 36900.0,
+   "price_b": 22450.0,
    "skew_long": 0.12,
    "skew_short": 0.58,
-   "timestamp": "2026-12-15 09:01:54"
+   "timestamp": "2026-12-15 09:17:15"
   },
   {
    "stock_name": "대원전선",
-   "sz_value": -0.42,
+   "sz_value": -0.47,
    "signal": "OUT",
-   "price_a": 10470.0,
-   "price_b": 9480.0,
+   "price_a": 10400.0,
+   "price_b": 9490.0,
    "skew_long": -0.3,
    "skew_short": -0.34,
-   "timestamp": "2026-12-15 09:01:54"
+   "timestamp": "2026-12-15 09:17:15"
   },
   {
    "stock_name": "호텔신라",
-   "sz_value": -0.78,
+   "sz_value": -0.87,
    "signal": "OUT",
-   "price_a": 36700.0,
+   "price_a": 36450.0,
    "price_b": 26800.0,
    "skew_long": 0.29,
    "skew_short": 0.0,
-   "timestamp": "2026-12-15 09:01:54"
+   "timestamp": "2026-12-15 09:17:15"
   },
   {
    "stock_name": "SK이노베이션",
-   "sz_value": -0.82,
+   "sz_value": -0.85,
    "signal": "OUT",
-   "price_a": 93100.0,
+   "price_a": 92900.0,
    "price_b": 52000.0,
    "skew_long": 0.02,
    "skew_short": -0.17,
-   "timestamp": "2026-12-15 09:01:54"
+   "timestamp": "2026-12-15 09:17:15"
   },
   {
    "stock_name": "현대건설",
-   "sz_value": -1.23,
+   "sz_value": -1.13,
    "signal": "OUT",
-   "price_a": 79300.0,
-   "price_b": 41950.0,
+   "price_a": 79800.0,
+   "price_b": 41900.0,
    "skew_long": -1.32,
    "skew_short": 0.39,
-   "timestamp": "2026-12-15 09:01:54"
+   "timestamp": "2026-12-15 09:17:15"
   },
   {
    "stock_name": "DL이앤씨",
-   "sz_value": -1.12,
+   "sz_value": -1.3,
    "signal": "OUT",
-   "price_a": 48300.0,
+   "price_a": 47600.0,
    "price_b": 19150.0,
    "skew_long": -0.5,
    "skew_short": 1.29,
-   "timestamp": "2026-12-15 09:01:54"
+   "timestamp": "2026-12-15 09:17:15"
   },
   {
    "stock_name": "GS",
-   "sz_value": -0.26,
+   "sz_value": -0.21,
    "signal": "OUT",
-   "price_a": 82100.0,
+   "price_a": 82600.0,
    "price_b": 51700.0,
    "skew_long": 0.49,
    "skew_short": 0.43,
-   "timestamp": "2026-12-15 09:01:54"
+   "timestamp": "2026-12-15 09:17:15"
   },
   {
    "stock_name": "대상",
-   "sz_value": -0.34,
+   "sz_value": -0.37,
    "signal": "OUT",
-   "price_a": 16890.0,
-   "price_b": 14010.0,
+   "price_a": 16850.0,
+   "price_b": 13990.0,
    "skew_long": -0.14,
    "skew_short": -0.35,
-   "timestamp": "2026-12-15 09:01:54"
+   "timestamp": "2026-12-15 09:17:15"
   },
   {
    "stock_name": "금호건설",
-   "sz_value": 0.13,
+   "sz_value": 0.09,
    "signal": "OUT",
-   "price_a": 10050.0,
+   "price_a": 9950.0,
    "price_b": 16800.0,
    "skew_long": -0.27,
    "skew_short": -0.16,
-   "timestamp": "2026-12-15 09:01:54"
+   "timestamp": "2026-12-15 09:17:15"
   },
   {
    "stock_name": "CJ제일제당",
-   "sz_value": 1.54,
+   "sz_value": 1.53,
    "signal": "CHK",
-   "price_a": 189300.0,
-   "price_b": 105000.0,
+   "price_a": 189500.0,
+   "price_b": 105200.0,
    "skew_long": 0.47,
    "skew_short": -0.68,
-   "timestamp": "2026-12-15 09:01:54"
+   "timestamp": "2026-12-15 09:17:15"
   },
   {
    "stock_name": "SK디스커버리",
-   "sz_value": 0.86,
+   "sz_value": 1.19,
    "signal": "CHK",
-   "price_a": 63000.0,
-   "price_b": 40300.0,
+   "price_a": 64700.0,
+   "price_b": 40100.0,
    "skew_long": -0.09,
    "skew_short": -0.56,
-   "timestamp": "2026-12-15 09:01:54"
+   "timestamp": "2026-12-15 09:17:15"
   },
   {
    "stock_name": "DL",
-   "sz_value": 1.43,
+   "sz_value": 1.07,
    "signal": "CHK",
-   "price_a": 47500.0,
+   "price_a": 46800.0,
    "price_b": 21200.0,
    "skew_long": -1.04,
    "skew_short": 1.41,
-   "timestamp": "2026-12-15 09:01:54"
+   "timestamp": "2026-12-15 09:17:15"
   },
   {
    "stock_name": "CJ",
-   "sz_value": 0.95,
+   "sz_value": 0.91,
    "signal": "CHK",
-   "price_a": 133300.0,
+   "price_a": 132950.0,
    "price_b": 62200.0,
    "skew_long": 0.26,
    "skew_short": 1.0,
-   "timestamp": "2026-12-15 09:01:54"
+   "timestamp": "2026-12-15 09:17:15"
   },
   {
    "stock_name": "롯데칠성",
-   "sz_value": 1.92,
+   "sz_value": 1.83,
    "signal": "CHK",
-   "price_a": 107300.0,
+   "price_a": 106800.0,
    "price_b": 64400.0,
    "skew_long": 1.0,
    "skew_short": -0.08,
-   "timestamp": "2026-12-15 09:01:54"
+   "timestamp": "2026-12-15 09:17:15"
   },
   {
    "stock_name": "SK",
-   "sz_value": -0.11,
+   "sz_value": -0.2,
    "signal": "OUT",
-   "price_a": 572000.0,
-   "price_b": 383500.0,
+   "price_a": 575000.0,
+   "price_b": 389000.0,
    "skew_long": 0.87,
    "skew_short": 0.28,
-   "timestamp": "2026-12-15 09:01:54"
+   "timestamp": "2026-12-15 09:17:15"
   },
   {
    "stock_name": "유한양행",
-   "sz_value": -0.0,
+   "sz_value": -0.05,
    "signal": "OUT",
-   "price_a": 80500.0,
-   "price_b": 68200.0,
+   "price_a": 79600.0,
+   "price_b": 67500.0,
    "skew_long": -0.31,
    "skew_short": -0.2,
-   "timestamp": "2026-12-15 09:01:54"
+   "timestamp": "2026-12-15 09:17:15"
   },
   {
    "stock_name": "남양유업",
-   "sz_value": 2.24,
-   "signal": "IN",
+   "sz_value": 1.78,
+   "signal": "CHK",
    "price_a": 42900.0,
-   "price_b": 25750.0,
+   "price_b": 26550.0,
    "skew_long": -0.12,
    "skew_short": 0.57,
-   "timestamp": "2026-12-15 09:01:54"
+   "timestamp": "2026-12-15 09:17:15"
   },
   {
    "stock_name": "BYC",
-   "sz_value": 2.05,
+   "sz_value": 2.84,
    "signal": "IN",
-   "price_a": 36850.0,
-   "price_b": 23950.0,
+   "price_a": 36700.0,
+   "price_b": 23200.0,
    "skew_long": 0.96,
    "skew_short": 0.41,
-   "timestamp": "2026-12-15 09:01:54"
+   "timestamp": "2026-12-15 09:17:15"
   }
  ],
  "divergent_signals": [
   {
-   "stock_name": "남양유업",
-   "sz_value": 2.24,
-   "signal": "IN",
-   "price_a": 42900.0,
-   "price_b": 25750.0,
-   "skew_long": -0.12,
-   "skew_short": 0.57,
-   "timestamp": "2026-12-15 09:01:54"
-  },
-  {
    "stock_name": "BYC",
-   "sz_value": 2.05,
+   "sz_value": 2.84,
    "signal": "IN",
-   "price_a": 36850.0,
-   "price_b": 23950.0,
+   "price_a": 36700.0,
+   "price_b": 23200.0,
    "skew_long": 0.96,
    "skew_short": 0.41,
-   "timestamp": "2026-12-15 09:01:54"
+   "timestamp": "2026-12-15 09:17:15"
   }
  ]
 }
